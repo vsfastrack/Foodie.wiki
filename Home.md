@@ -5,7 +5,7 @@ URL : http://localhost:3000/users/register
 request : {
  "email" : "vsfastrack@gmail.com",
  "phone" : "8384882725",
- "password":"V1090810729v*"
+ "password":[Password]"
  }
 
 
