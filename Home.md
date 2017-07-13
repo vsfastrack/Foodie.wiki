@@ -2,15 +2,17 @@
 
 URL : http://localhost:3000/users/register
 
-`request : {``
- ``"email" : <ValidUserEmailId>,``
- ``"phone" : "[User Phone number optional],``
- ``"password":<Password>``
- ``}``
+request : {
+ "email" : "vsfastrack@gmail.com",
+ "phone" : "8384882725",
+ "password":"V1090810729v*"
+ }
 
-`response : {`
-`"action": "User Registration",`
-`"success": true,`
-`"ststusCode": 101,`
-`"msg": "User is successfully registered"`
-`}`
+
+response : {
+"action": "User Registration",
+"success": true,
+"ststusCode": 101,
+"msg": "User is successfully registered"
+}
+
